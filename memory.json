@@ -1,0 +1,46 @@
+{
+    "exact_facts": {
+        "alphabet": "The English alphabet has 26 letters: A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.",
+        "vowels": "The 5 standard English vowels are A, E, I, O, U (and sometimes Y).",
+        "consonants": "There are 21 consonants in English: B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z.",
+        "parts of speech": "The 8 main parts of speech are: Noun, Pronoun, Verb, Adjective, Adverb, Preposition, Conjunction, and Interjection.",
+        "noun": "A noun names a person, place, thing, or idea (e.g., dog, city, happiness).",
+        "verb": "A verb expresses an action or a state of being (e.g., run, think, is).",
+        "adjective": "An adjective describes or modifies a noun or pronoun (e.g., fast, blue, tall).",
+        "adverb": "An adverb modifies a verb, adjective, or another adverb—often ending in -ly (e.g., quickly, very).",
+        "pronoun": "A pronoun replaces a noun (e.g., he, she, they, it, we).",
+        "preposition": "A preposition shows relationships in time or space (e.g., in, on, at, under, between).",
+        "conjunction": "A conjunction connects words or clauses (e.g., and, but, or, because, although).",
+        "tenses": "English has 3 main time frames (Past, Present, Future), each with 4 aspects: Simple, Continuous, Perfect, and Perfect Continuous (12 tenses total).",
+        "articles": "Articles define nouns: 'a' and 'an' are indefinite articles; 'the' is the definite article.",
+        "sentence patterns": "Common English sentence patterns: 1) S+V (Birds fly), 2) S+V+O (She reads books), 3) S+V+Adj (He is happy), 4) S+V+Adv (They arrived early), 5) S+V+IO+DO (I gave him a gift)."
+    },
+    "sentence_patterns": [
+        {
+            "pattern": "^my name is (?P<name>.+)$",
+            "reply": "Nice to meet you, {name}!"
+        },
+        {
+            "pattern": "^i am (?P<adj>.+)$",
+            "reply": "Got it—you're feeling or describing yourself as '{adj}'."
+        },
+        {
+            "pattern": "^what is a (?P<word>.+)$",
+            "reply": "You're asking for the definition of '{word}'. Want to teach me what it means?"
+        },
+        {
+            "pattern": "^how do you spell (?P<word>.+)$",
+            "reply": "'{word}' is spelled: {spelled}"
+        },
+        {
+            "pattern": "^is (?P<letter>[a-z]) a vowel$",
+            "reply": "{vowel_check}"
+        },
+        {
+            "pattern": "^past tense of (?P<verb>[a-z]+)$",
+            "reply": "{past_tense}"
+        }
+    ],
+    "hi": "Hey",
+    "hey": "Hellow"
+}
